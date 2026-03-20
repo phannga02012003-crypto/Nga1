@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chương Sách Đáng Nhớ | Nga gửi Team</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        :root { --primary: #4b6584; --bg: #f7f9fc; --text: #2d3436; }
+        body { font-family: 'Be Vietnam Pro', sans-serif; background: var(--bg); margin: 0; padding: 20px; color: var(--text); display: flex; justify-content: center; }
+        .container { background: white; padding: 40px 30px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); max-width: 750px; width: 100%; border-top: 6px solid var(--primary); text-align: center; }
+        h1 { font-family: 'Playfair Display', serif; font-style: italic; color: var(--primary); font-size: 32px; margin-bottom: 20px; }
+        .group-photo-box { width: 100%; max-height: 500px; overflow: hidden; border-radius: 8px; margin-bottom: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .group-photo { width: 100%; height: auto; display: block; }
+        .intro-text { font-style: italic; color: #636e72; line-height: 1.8; margin-bottom: 35px; border-left: 3px solid var(--primary); padding-left: 20px; text-align: left; font-size: 16px; }
+        .search-section { margin-bottom: 40px; background: #f1f2f6; padding: 25px; border-radius: 8px; }
+        input { padding: 12px; width: 80%; border: 1px solid #ddd; border-radius: 25px; outline: none; text-align: center; font-size: 16px; margin-bottom: 15px; font-family: inherit; }
+        button { padding: 12px 35px; background: var(--primary); color: white; border: none; border-radius: 25px; cursor: pointer; text-transform: uppercase; font-weight: 500; transition: 0.3s; letter-spacing: 1px; }
+        button:hover { background: #2f3542; transform: translateY(-2px); }
+        #messageBox { display: none; text-align: left; margin-top: 40px; padding-top: 30px; border-top: 1px solid #eee; animation: fadeIn 0.8s ease; }
+        h2 { font-family: 'Playfair Display', serif; color: var(--primary); font-size: 26px; margin-bottom: 20px; border-bottom: 1px solid #f1f2f6; padding-bottom: 10px; }
+        .letter-content { line-height: 2.1; white-space: pre-wrap; font-size: 16px; color: #333; }
+        .signature { margin-top: 30px; text-align: right; font-style: italic; font-weight: 500; color: var(--primary); font-size: 18px; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Chương Sách Đáng Nhớ</h1>
+    <div class="group-photo-box">
+        <img src="https://lh3.googleusercontent.com/d/1qGtYP5t4pmHZ4XMHuuc49is7eDkIFlF4" class="group-photo" alt="Team Ocean Edu">
+    </div>
+
+    <div class="intro-text">
+        "Nếu cuộc đời là một cuốn sách, thì quãng thời gian làm việc cùng mọi người chính là một chương rất đẹp trong cuốn sách của tôi. <br>
+        Hôm nay tôi phải lật sang một trang mới, nhưng chương cũ này chắc chắn sẽ luôn là phần đáng nhớ nhất."
+    </div>
+
+    <div class="search-section">
+        <input type="text" id="nameInput" placeholder="Nhập mật mã Nga đã dặn...">
+        <br>
+        <button onclick="reveal()">Lật mở kỉ niệm</button>
+    </div>
+
+    <div id="messageBox">
+        <h2 id="greetName"></h2>
+        <div class="letter-content" id="personalText"></div>
+        <div class="signature">Thân ái, <br> Nga</div>
+
+        <div style="margin-top: 60px; padding-top: 30px; border-top: 2px dashed #ddd;">
+            <h3 style="font-family: 'Playfair Display', serif; text-align: center; color: var(--primary);">Gửi đôi lời cho tớ nhé... ✨</h3>
+            <div style="border-radius:8px; overflow:hidden; border:1px solid #eee;">
+                <iframe src="https://padlet.com/embed/e8gtlue85nw5r9aw" frameborder="0" width="100%" height="608" style="display:block;"></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const letters = {
+        "sep 1": { 
+            name: "Chị Phúc", 
+            content: `Chào chị. Nếu xem mỗi chặng đường công việc là một hành trình, thì với em, 6 tháng vừa qua là một đoạn đường rất đáng nhớ khi được đồng hành cùng chị.\nTrong hành trình ấy, chúng ta đã cùng đi qua nhiều cột mốc nhỏ: ngày Phụ nữ, ngày Nhà giáo, sinh nhật của em và cả kỳ nghỉ Tết. Những dịp tưởng chừng giản dị nhưng lại trở thành những kỷ niệm khiến đoạn đường ấy trở nên ấm áp và ý nghĩa hơn.\nTrong suốt thời gian làm việc cùng chị, có một câu nói của chị mà em vẫn luôn nhớ:\n “Cái gì có trong đầu rồi thì sẽ có trong tay.”\n Giống như một lời nhắc rằng nếu mình đủ tin tưởng và kiên định với điều mình nghĩ, thì con đường phía trước rồi cũng sẽ mở ra.\nHành trình phía trước chắc chắn còn rất dài. Em hy vọng rằng trên chặng đường đó, chị vẫn luôn giữ được sự sáng suốt trong suy nghĩ, sự mạnh mẽ trong quyết định và một trái tim thiện lành như chị vốn có.\nCảm ơn chị vì đã cho em được đi cùng một đoạn đường trong hành trình ấy.`
+        },
+        "bobo": {
+            name: "Thảo",
+            content: `Chào cô bạn cùng tuổi đầu tiên của tớ ở chi nhánh, cũng là một trong những đồng nghiệp đầu tiên tớ có cơ hội quen khi bắt đầu làm việc ở đây.\nNếu mỗi nơi làm việc giống như một chuyến hành trình, thì cậu chính là một trong những người bạn đồng hành xuất hiện rất sớm trên đoạn đường đó.\nẤn tượng đầu tiên của tớ về cậu khá đơn giản thôi: xinh và rất duyên. Lần đầu chúng ta nói chuyện là khi tớ đưa Gia Huy đi test. Từ một lần gặp gỡ bình thường như thế, rồi mọi thứ cứ tự nhiên tiếp diễn — chúng ta cùng ăn, cùng nói chuyện, và dần trở nên quen thuộc hơn.\nSau khi chị Hạnh nghỉ, thật tình cờ khi chúng ta lại ngồi gần nhau. Nhờ vậy mà có thêm nhiều cơ hội để nói chuyện, để hiểu nhau hơn một chút trong những ngày làm việc.\nKỷ niệm thì thật ra có khá nhiều, nhưng khi viết ra lại thấy lời thì ít mà nhớ thì nhiều. Tao chỉ mong rằng trên con đường phía trước, mày sẽ luôn vui vẻ, khỏe mạnh, đi đúng con đường mình chọn và con đường m chọn sẽ luôn là con đường rực rỡ và phù hợp với mày nhất\nChúc Bon và Bông luôn khỏe mạnh, hay ăn chóng lớn và mang lại thật nhiều niềm vui cho gia đình.\nVà cũng mong rằng trong ngày dài tháng rộng sau này, nếu có dịp gặp lại nhau ở một nơi nào đó, chúng ta vẫn có thể mỉm cười và nói chuyện với nhau một cách tự nhiên như những ngày đã từng.`
+        },
+        "8 nam": {
+            name: "Cô Thúy",
+            content: `Hello bạn iu!\nVậy là chúng ta đã quen nhau được 8 năm rồi nhỉ, một khoảng thời gian mà nghĩ lại mới thấy… dài thật đấy.\nNhưng mà mình thì chưa cần nói lời tạm biệt đâu, vì dù có rời OE thì chúng ta chỉ là không còn là đồng nghiệp, chứ vẫn luôn là bạn của nhau.\n3 tháng làm việc cùng nhau tuy không dài, nhưng với tớ vẫn là một khoảng thời gian đáng nhớ.\nNếu có lúc nào đó tớ chưa hỗ trợ được cậu như mong muốn ban đầu, thì cho tớ xin lỗi nhé.\nChúng ta có kha khá ảnh “thực chiến” cùng nhau, mà thôi… lười quá nên chưa cop gửi lại cho cậu 😄 (để khi nào chăm thì gửi sau nha).\nChúc bạn ở Ocean Edu sẽ luôn học được nhiều điều mới, kiếm được thật nhiều tiền, ngày càng trưởng thành và xinh đẹp hơn.\nVà đặc biệt là:\nMỗi tháng phất hai cờ, lương về đều đều, cuối năm xách vàng và chàng về nhà nhé! ✨`
+        },
+        "6 thang": {
+            name: "Cô Phương",
+            content: `Em là Nga đây.\nTrùng hợp là khi viết những dòng này, thì chị đã đến và nghe thấy câu nói này: “Nghĩ hôm nay là ngày làm việc cuối cùng của Nga nên tao mới lên.”\nEm không biết phải diễn tả thế nào, chỉ thấy trong lòng chùng xuống một nhịp, giống như nhận ra rằng… hôm nay thật sự là những ngày gần cuối được ngồi cùng một chỗ với các chị.\nChị em mình đã đi cùng nhau gần nửa năm, một quãng thời gian không dài, nhưng đủ để những ngày bình thường trở nên có ý nghĩa hơn một chút.\nNếu ví khoảng thời gian ấy như một tấm vải, thì những lần chúng ta ngồi nấu xói thâu trưa với nhau chính là những sợi chỉ nhỏ, đan vào nhau một cách lặng lẽ mà khi nhìn lại, mới thấy nó đã tạo thành một phần rất riêng và khó quên trong cả tấm vải biểu trưng cho quan hệ đồng nghiệp của chị em mình.\nBây giờ chị đang ở một vị trí mới, giống như bước sang một khoảng không rộng hơn, nhiều ánh sáng hơn, nhưng cũng có thể sẽ nhiều gió và bão hơn.\nHi vọng, chị vẫn luôn giữ được sự vững vàng trong cách chị nhìn nhận mọi thứ, và tập trung hơn cho công việc của mình. Cảm ơn chị! Chúc chị luôn phất cao lá cờ về đích chiến thắng.`
+        },
+        "9 thang": {
+            name: "Chị Hà Trang",
+            content: `Chào cô Trang!\nTrong tất cả nhân sự hiện nay, thì chị là đồng nghiệp mà em làm lâu nhất, hehe, nên chúng ta cũng có nhiều chuyện để nói.\nLúc em vào thì thấy khó ở nhất là chị Giang, chị Trang, ôi hai khuôn mặt mà em cảm giác đối diện em cứ thấy làm gì sai. Và cú ngoặt, là hai người đàn bà này đã hỗ trợ có học viên đầu tiên. Thật sự lúc đầu, cảm giác rất là tuyệt và yomost.\nSau này tiếp xúc nhiều hơn, nói chuyện nhiều hơn, thì em mới nhận ra… thực ra mọi thứ cũng rất bình thường, chỉ là do lúc đầu em tự “overthinking” thôi.\nCảm ơn chị vì trong khoảng thời gian qua đã hỗ trợ giúp đỡ em. Em cũng hy vọng rằng sau này, nếu có cơ hội các cháu của em được chị chủ nhiệm, thì chắc chắn các con sẽ tiến bộ hơn nhờ chị để ý giúp nhé.\nChúc chị sẽ luôn giữ được năng lượng, sự nhiệt tình và “cái vibe” rất riêng của mình.`
+        },
+        "cm": {
+            name: "Cô Duyên",
+            content: `Chào cô Duyên!\n22 ngày làm việc cùng nhau, nghe thì ngắn thật, nhưng cũng đủ để chị nhớ đến em như một người đồng nghiệp khá dễ thương.\nThời gian mình tiếp xúc không quá nhiều, cũng chưa có quá nhiều kỷ niệm, nhưng những lần nói chuyện hay làm việc cùng nhau đều khiến chị thấy rất thoải mái và dễ gần.\nChị chỉ mong rằng thời gian tới, em sẽ luôn giữ được năng lượng tích cực của mình, làm tốt công việc, yêu thêm các cháu và có nhiều tái phí; cũng như dần tìm được hướng đi phù hợp với bản thân.\nNhững gì em đang cố gắng rồi sẽ có kết quả xứng đáng.\nÀ, nếu có thể thì mấy cháu của chị nhờ em để ý giúp thêm một chút: đặc biệt là Phương Anh, Bảo Nam lớp Kid 3A; Bảo Châu lớp Kid 3B với Song Huy. Chị cảm ơn em trước nha! 😄`
+        },
+        "22 ngay": {
+            name: "Cô Lệ",
+            content: `Chào chị Lệ.\nĐồng nghiệp 22 ngày của em, nghe danh đã lâu và nay có cơ hội làm việc cùng chị.\nChúng ta mới chỉ tiếp xúc gần và nói chuyện với nhau nhiều hơn của buổi thực chiến hôm trước. Em cảm nhận được chị mở lòng và chia sẻ nhiều hơn, và em thấy giữa chúng ta có một chút gì đó… khá giống nhau. Không quá ồn ào, nhưng đủ để hiểu và cảm thấy dễ nói chuyện.\nThật lòng, em mong rằng chị sẽ luôn vui vẻ và vững vàng với những gì mình đang lựa chọn. Những dự định chị đang ấp ủ rồi sẽ dần thành hình, và trên hành trình đó, tất cả đều sẽ trở thành những bài học quý giá.\nĐôi lời ngắn gọn, hẹn gặp lại chị!`
+        },
+        "hehe": {
+            name: "Chị Liên",
+            content: `Chào cô Liên! Một người chị mà em vô cùng yêu quý khi làm việc tại OE!\nCó những mối quan hệ không cần quá lâu, nhưng lại đủ để trở thành một điều tuyệt vời và ấm áp, và với em, chị là một người như vậy.\nEm vẫn nhớ những lần được đi cùng chị, ngồi nấu xói với chị, và cả những lần được chị cho “tá túc” qua đêm. Những điều rất bình thường thôi, nhưng lại giống như những chiếc đèn nhỏ, làm cho khoảng thời gian ấy trở nên dễ chịu hơn rất nhiều.\nCảm ơn chị vì đã luôn nhẹ nhàng, quan tâm và tốt với em theo cách rất riêng của chị.\nChúc chị lúc nào cũng bình yên, vui vẻ và hạnh phúc, vẫn giữ được sự ấm áp mà ai ở gần cũng có thể cảm nhận được.\nChúc chị mỗi tháng đều phất cờ, lương hơn chục củ, tiền đủ để tiêu! Hi vọng mỗi tháng vẫn được tụ họp với mọi người.`
+        },
+        "5s": {
+            name: "Cô Vi",
+            content: `Hello cô Vi! Một người chị vô cùng đáng yêu của em!\nDù thời gian tiếp xúc và làm việc với chị chưa được nhiều nhưng lại có rất nhiều kỉ niệm với nhau.\nTừ những bữa lẩu ốc đầu tiên, cho đến chuyến xe bão táp ngày 25 Tết đó, thì những góc nhìn của em về chị cũng thay đổi hoàn toàn. Nhìn về ngoài có hơi sang chảnh, kiêu kì nhưng thực chất là vô cùng hài hước, đáng yêu và hòa đồng.\nEm thật sự thấy may mắn vì trong khoảng thời gian này, mình lại có duyên được quen và làm việc cùng chị.\nChúc chị lúc nào cũng vui vẻ, hạnh phúc và tràn đầy năng lượng tích cực. Mong rằng trên chặng đường phía trước, chị sẽ luôn đạt được những điều mình mong muốn!`
+        }
+    };
+
+    function removeAccents(str) {
+        return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
+    }
+
+    function reveal() {
+        const input = document.getElementById('nameInput').value.toLowerCase().trim();
+        const rawInput = removeAccents(input); 
+        const box = document.getElementById('messageBox');
+        
+        let foundKey = Object.keys(letters).find(key => {
+            return rawInput === removeAccents(key);
+        });
+
+        if (foundKey) {
+            document.getElementById('greetName').innerText = "Thân gửi " + letters[foundKey].name + " !";
+            document.getElementById('personalText').innerText = letters[foundKey].content;
+            box.style.display = "block";
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.8 }, colors: ['#4b6584', '#ffffff'] });
+            setTimeout(() => { box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 500);
+        } else {
+            alert("Mật mã chưa chính xác. Nga dặn bạn mật mã gì thế? Thử lại nhé!");
+        }
+    }
+
+    document.getElementById("nameInput").addEventListener("keyup", function(event) {
+        if (event.keyCode === 13) { reveal(); }
+    });
+</script>
+</body>
+</html>
